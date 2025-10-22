@@ -1,0 +1,6 @@
+[
+  {"id":1,"title":"Atomic Habits","author":"James Clear","available":true},
+  {"id":2,"title":"Deep Work","author":"Cal Newport","available":false},
+  {"id":3,"title":"Harry Potter","author":"J.K.Rowling","available":true},
+   {"id":4,"title":"Code One","author":"Meg","available":false}
+]
